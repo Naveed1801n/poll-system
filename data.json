@@ -1,0 +1,32 @@
+{
+  "polls": {
+    "group-poll-1": {
+      "id": "group-poll-1",
+      "question": "Where should we hang out this weekend?",
+      "options": [
+        {
+          "text": "Cafe",
+          "votes": 0,
+          "voters": []
+        },
+        {
+          "text": "Park",
+          "votes": 0,
+          "voters": []
+        },
+        {
+          "text": "Movie",
+          "votes": 0,
+          "voters": []
+        },
+        {
+          "text": "Home",
+          "votes": 0,
+          "voters": []
+        }
+      ],
+      "allowMultiple": false,
+      "totalVotes": 0
+    }
+  }
+}
