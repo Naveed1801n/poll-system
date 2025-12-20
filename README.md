@@ -25,9 +25,8 @@ package.json
    npm start
    ```
 3. Open:
-   - User poll: http://localhost:3000/
-   - Admin dashboard: http://localhost:3000/admin.html
-
+   - User poll:  https://poll-system-ih0g.onrender.com
+   - Admin dashboard: https://poll-system-ih0g.onrender.com/admin.html
 ## Deploy
 Push to GitHub and use Render, Railway, or any Node.js hosting that supports WebSockets.
 Set start command: `npm start`.
